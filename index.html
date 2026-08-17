@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postura — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #121212; }
+    a { color: #7fb2ff; }
+    table { border-color: #333 !important; }
+    th, td { border-color: #333 !important; }
+    code { background: #1e1e1e; }
+  }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1.5rem; }
+  .updated { color: #666; font-size: 0.9rem; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+  th { background: rgba(127,127,127,0.08); }
+  code { background: rgba(127,127,127,0.12); padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+  ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+
+<h1>Postura — Privacy Policy</h1>
+<p class="updated"><strong>Last updated: 5 August 2026</strong></p>
+
+<p>Postura is a posture coach that runs entirely on your device. This policy explains
+what the app does with your information. The short version: Postura does not collect
+anything, does not have a server, and does not need an account.</p>
+
+<h2>What Postura does not do</h2>
+<ul>
+  <li>No camera or microphone access. The app never requests these permissions.</li>
+  <li>No account, sign-up, login, or email address.</li>
+  <li>No analytics, telemetry, advertising, tracking, or crash-reporting service.</li>
+  <li>No user data is transmitted off your device by the app. Postura has no backend
+    server to send data to.</li>
+  <li>No selling or sharing of personal information with anyone.</li>
+</ul>
+
+<h2>What Postura stores on your device</h2>
+<p>All of the following stays in Postura's private app storage. It is never uploaded,
+and it is deleted when you uninstall the app.</p>
+<table>
+  <thead>
+    <tr><th>Data</th><th>Purpose</th><th>Where it lives</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Accelerometer and gyroscope readings</td><td>Calculating phone inclination in real time</td><td>Held in memory only</td></tr>
+    <tr><td>Your calibration baseline</td><td>Remembering your preferred healthy phone position</td><td>Local app preferences</td></tr>
+    <tr><td>Settings (sensitivity, haptics, overlay, developer toggles)</td><td>Remembering your choices</td><td>Local app preferences</td></tr>
+    <tr><td>Decision audit log — angle, confidence, posture zone, timestamps, and any accuracy feedback you tap</td><td>Letting you inspect why the app made a decision</td><td>Local SQLite database on your device</td></tr>
+  </tbody>
+</table>
+<p>The decision audit log is only recorded while the optional <strong>Dev mode</strong>
+setting is turned on. It is off by default.</p>
+<p>Postura reads motion sensors, not health or biometric records. It estimates how far
+your phone has tilted; it cannot observe your body, and it does not access any
+health platform, fitness account, or medical record.</p>
+
+<h2>Exporting your data</h2>
+<p>The <strong>Export audit data</strong> feature builds a CSV file from your local
+audit log and hands it to your device's standard share sheet. This only happens when
+you tap the button, and you choose the destination. Postura does not upload the file
+anywhere, and it has no visibility into where you send it. If you share the file with
+another app or person, that data leaves your device under your control and this
+policy no longer governs it.</p>
+
+<h2>Donations and Google Play Billing</h2>
+<p>Postura is free. If you choose to make an optional donation, the transaction is
+processed entirely by <strong>Google Play Billing</strong>. Postura never sees,
+handles, or stores your payment details — no card numbers, no billing address, no
+name. The app only learns whether a purchase succeeded, failed, or was cancelled.</p>
+<p>Google's handling of that transaction is covered by the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Google Play Billing is the only third party involved in the app in any way.</p>
+
+<h2>Permissions and why they are needed</h2>
+<table>
+  <thead>
+    <tr><th>Permission</th><th>Why</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>HIGH_SAMPLING_RATE_SENSORS</code></td><td>Reading the accelerometer and gyroscope fast enough to judge posture reliably</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_HEALTH</code></td><td>Keeping posture monitoring running with a visible, dismissible status notification</td></tr>
+    <tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing that monitoring status notification</td></tr>
+    <tr><td><code>VIBRATE</code></td><td>Delivering the haptic nudge</td></tr>
+    <tr><td><code>SYSTEM_ALERT_WINDOW</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>The optional, off-by-default edge glow shown over other apps. It is click-through and draws no content of its own beyond a coloured edge</td></tr>
+    <tr><td><code>RECEIVE_BOOT_COMPLETED</code> / <code>WAKE_LOCK</code></td><td>Used by the background-service library to keep monitoring alive</td></tr>
+    <tr><td><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code></td><td>Required by Google Play Billing. Postura itself makes no network requests</td></tr>
+  </tbody>
+</table>
+
+<h2>Children</h2>
+<p>Postura is not directed at children and does not knowingly collect information from
+anyone, of any age.</p>
+
+<h2>Deleting your data</h2>
+<p>Because everything is local, clearing the app's storage or uninstalling Postura
+permanently removes all of it. There is nothing held elsewhere to request deletion
+of. You can also reset your calibration at any time from Settings.</p>
+
+<h2>Medical disclaimer</h2>
+<p>Postura provides biofeedback, not medical advice. Phone inclination is a proxy for
+posture, not a measurement of your neck or spine. Postura is not a medical device and
+is not intended to diagnose, treat, cure, or prevent any condition. Talk to a
+qualified healthcare professional about pain or medical concerns.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at this address with
+a revised date above.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <strong>derrick.vanfrausum@gmail.com</strong></p>
+
+</body>
+</html>
